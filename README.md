@@ -63,3 +63,24 @@ I use AI to reduce repetitive work and explore ideas. I want to strengthen my ow
 > AI를 단순히 사용하는 사람이 아니라, AI를 제대로 이해하고 활용하여 더 나은 판단과 결과를 만드는 사람이 되고 싶습니다.
 
 <!-- Selected projects: add only after a separate publication review and approval -->
+
+## 🗓️ 2027 Growth Roadmap
+
+<p align="center">
+  <img src="growth-roadmap-2027.svg" alt="January–May 2027 learning roadmap: AI enablement, data analytics, business and finance, GitHub and portfolio, and English. Planned milestones from foundations to validation." width="100%">
+</p>
+
+**Goals, not completed achievements.** I will update this roadmap based on what I can independently explain, apply, and verify.
+
+<details>
+<summary>Monthly learning targets (text version)</summary>
+
+| Area | Jan | Feb | Mar | Apr | May |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| AI | AI basics | Workflow design | Automation | Integration | Measure impact |
+| Data | EDA / Python | Statistics | SQL | ML practice | Analysis case |
+| Business & finance | Finance basics | Cost & profit | KPIs | Strategy analysis | Planning report |
+| GitHub & portfolio | Git basics | Code management | Project work | Document results | Portfolio |
+| English | Conversation | Expand vocabulary | OPIc practice | Workplace English | Keep learning |
+
+</details>
